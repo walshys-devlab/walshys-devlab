@@ -4,7 +4,7 @@ I'm a **self-taught frontend developer** currently learning how to build respons
 
 I'm working through **The Odin Project** and using GitHub to document my learning, practise my skills and build projects from scratch.
 
-My long-term goal is to turn web development into a career and land my first **Junior Frontend Developer** role.
+My long-term goal is to turn web development into a career, delivering websites independently as a freelancer and developing the skills needed for junior frontend roles.
 
 ---
 
@@ -76,7 +76,7 @@ Each project gives me an opportunity to practise what I've learned and improve t
 * Improve my Git and GitHub workflow
 * Learn how to plan and document projects properly
 * Write cleaner and more maintainable code
-* Land my first Junior Frontend Developer role
+* Prepare for freelance website projects and junior frontend roles
 
 ---
 
@@ -106,3 +106,20 @@ I'm focused on **consistent progress over pretending to know everything**.
 ---
 
 > Building one project at a time and improving with every commit.
+
+
+## Training roadmap — start here
+
+I am rebuilding my fundamentals through structured practice. The projects below are learning exercises, not paid client engagements. My simulated agency projects will be clearly labelled as such.
+
+| Order | Repository | Focus |
+| --- | --- | --- |
+| 1 | [odin-recipes](https://github.com/walshys-devlab/odin-recipes) | HTML, files and Git |
+| 2 | [css-exercises](https://github.com/walshys-devlab/css-exercises) | CSS fundamentals |
+| 3 | [landing-page](https://github.com/walshys-devlab/landing-page) | Responsive design |
+| 4 | [rock-paper-scissors](https://github.com/walshys-devlab/rock-paper-scissors) | JavaScript logic |
+| 5 | [etch-a-sketch](https://github.com/walshys-devlab/etch-a-sketch) | DOM and events |
+| 6 | [calculator](https://github.com/walshys-devlab/calculator) | Functions, state and testing |
+| 7 | [sam-walsh-portfolio](https://github.com/walshys-devlab/sam-walsh-portfolio) | Verified project case studies |
+
+Progress is assessed through independent work, testing and documentation. The list is a planned sequence, not a claim that the projects are finished.
