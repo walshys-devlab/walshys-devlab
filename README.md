@@ -107,19 +107,22 @@ I'm focused on **consistent progress over pretending to know everything**.
 
 > Building one project at a time and improving with every commit.
 
+## Practical training projects — start here
 
-## Training roadmap — start here
+These are fictional client briefs for learning, not paid engagements or completed portfolio work. The original repository names and earlier learning work are retained.
 
-I am rebuilding my fundamentals through structured practice. The projects below are learning exercises, not paid client engagements. My simulated agency projects will be clearly labelled as such.
-
-| Order | Repository | Focus |
+| Order | Project brief | Skills |
 | --- | --- | --- |
-| 1 | [odin-recipes](https://github.com/walshys-devlab/odin-recipes) | HTML, files and Git |
-| 2 | [css-exercises](https://github.com/walshys-devlab/css-exercises) | CSS fundamentals |
-| 3 | [landing-page](https://github.com/walshys-devlab/landing-page) | Responsive design |
-| 4 | [rock-paper-scissors](https://github.com/walshys-devlab/rock-paper-scissors) | JavaScript logic |
-| 5 | [etch-a-sketch](https://github.com/walshys-devlab/etch-a-sketch) | DOM and events |
-| 6 | [calculator](https://github.com/walshys-devlab/calculator) | Functions, state and testing |
-| 7 | [sam-walsh-portfolio](https://github.com/walshys-devlab/sam-walsh-portfolio) | Verified project case studies |
+| 1 | [Bean & Brew — Café Menu & Recipe Library](https://github.com/walshys-devlab/odin-recipes) | HTML, file paths, Git |
+| 2 | [Harbour Community Hub — UI Component Practice](https://github.com/walshys-devlab/css-exercises) | CSS, accessibility |
+| 3 | [Ridgeway Home Services — Trades Website](https://github.com/walshys-devlab/landing-page) | Responsive HTML/CSS, design |
+| 4 | [Greenfield Retail — Stock Reorder Tool](https://github.com/walshys-devlab/rock-paper-scissors) | JavaScript logic |
+| 5 | [Willow Rooms — Venue Floor Planner](https://github.com/walshys-devlab/etch-a-sketch) | DOM, events, CSS Grid |
+| 6 | [Northshore Print Studio — Quote Estimator](https://github.com/walshys-devlab/calculator) | Functions, forms, testing |
+| 7 | [Walshy's DevLab — Freelance Portfolio](https://github.com/walshys-devlab/sam-walsh-portfolio) | Case studies, deployment, handover |
 
-Progress is assessed through independent work, testing and documentation. The list is a planned sequence, not a claim that the projects are finished.
+### How to use these repositories
+
+Start with the first project when assigned by the simulated project manager. Open its README, follow the first ticket, and record evidence before progressing. Work on one project at a time, using the five-hour weekly training timetable. Agree deadlines at kickoff. Monthly briefs may introduce other sectors or technologies as skills develop.
+
+The projects are planned, not claims of completed work. Implementation, testing, documentation and portfolio evidence must be genuine.
